@@ -1,5 +1,7 @@
 Before diving into the details, here's how you can publish a new version.
 
+> The process described in this page is mostly influenced by this official Spinnaker [example plugin](https://github.com/spinnaker-plugin-examples/pf4jStagePlugin).
+
 ```
 # Make sure you are on the `master` branch.
 git checkout master
