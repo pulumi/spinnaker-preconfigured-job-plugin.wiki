@@ -2,7 +2,7 @@ Welcome to the spinnaker-preconfigured-job-plugin wiki!
 
 > Looking for info on how to publish a new release? See [[Publishing a new release]].
 
-How does this plugin work?
+### How does this plugin work?
 
 Spinnaker's plugin framework offers "extension points". Extension points are exactly what they sound like. They are points where you can write a custom extension. Your extension is provided to the framework by means of a "plugin". Spinnaker utilizes [pf4j](https://github.com/pf4j/pf4j); a plugin framework for Java. Spinnaker currently has two [documented points of extension](https://www.spinnaker.io/guides/developer/plugin-creators/overview/#finding-an-extension-point).
 
